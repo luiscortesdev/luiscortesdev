@@ -34,7 +34,7 @@ I currently maintain **[SiteMD](https://github.com/luiscortesdev/sitemd)**, a st
 
 ## Stack
 
-<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=ts,py,java,nodejs,deno,postgres,supabase,react,nextjs,githubactions,vitest&theme=light" alt="TypeScript, Python, Java, Node.js, Deno, PostgreSQL, Supabase, React, Next.js, GitHub Actions, Vitest" /></a>
+<a href="https://skillicons.dev"><img src="./assets/typescript.svg" alt="TypeScript" /><img src="https://skillicons.dev/icons?i=py,java,nodejs,deno,postgres,supabase,react,nextjs,github,githubactions,vitest&theme=light" alt="Python, Java, Node.js, Deno, PostgreSQL, Supabase, React, Next.js, GitHub, GitHub Actions, Vitest" /></a>
 
 <hr />
 <p>
